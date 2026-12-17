@@ -27,11 +27,26 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
+        HandleMovementInput();
     }
 
     private void FixedUpdate()
     {
         Vector3 move = new Vector3(movement.x, 0f, movement.y);
+        _rb.MovePosition(_rb.position + move * moveSpeed * Time.fixedDeltaTime);
+    }
+
+    private void HandleMovementInput()
+    {
+        movement = Vector2.zero;
+
+        if (Keyboard.current == null) return;
+        if (Keyboard.current.wKey.isPressed) movement.y += 1;
+        if (Keyboard.current.sKey.isPressed) movement.y -= 1;
+        if (Keyboard.current.aKey.isPressed) movement.x -= 1;
+        if (Keyboard.current.dKey.isPressed) movement.x += 1;
+
+        movement = Vector2.ClampMagnitude(movement, 1f);
     }
 
 }
