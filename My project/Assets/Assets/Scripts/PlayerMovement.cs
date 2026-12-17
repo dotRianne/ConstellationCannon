@@ -14,6 +14,9 @@ public class PlayerMovement : MonoBehaviour
 
     [Header("Interaction")]
     [SerializeField] private float interactRange = 3f;
+    [SerializeField] private LayerMask interactLayer;
+    [SerializeField] private GameObject interactionUI;
+    private Interactable currentInteractable;
 
 
     private Rigidbody _rb;
@@ -28,6 +31,7 @@ public class PlayerMovement : MonoBehaviour
     private void Update()
     {
         HandleMovementInput();
+        HandleInteraction();
     }
 
     private void FixedUpdate()
@@ -49,4 +53,35 @@ public class PlayerMovement : MonoBehaviour
         movement = Vector2.ClampMagnitude(movement, 1f);
     }
 
+    private void HandleInteraction()
+    {
+        if (Keyboard.current == null) return;
+        else {
+            Collider[] colliders = Physics.OverlapSphere(transform.position, interactRange, interactLayer);
+
+            currentInteractable = null;
+
+            float closestDistance = Mathf.Infinity;
+
+            foreach(Collider col in colliders)
+            {
+                Interactable interactable = col.GetComponent<Interactable>();
+
+                if (interactable != null)
+                {
+                    float distance = Vector3.Distance(transform.position, col.transform.position);
+
+                    if(distance < closestDistance)
+                    {
+                        closestDistance = distance;
+                        currentInteractable = interactable;
+                    }
+                }
+            }
+
+            if (interactionUI != null) interactionUI.SetActive(currentInteractable != null);
+
+            if (Keyboard.current.eKey.wasPressedThisFrame && currentInteractable != null) currentInteractable.Interact();
+        }
+    }
 }
