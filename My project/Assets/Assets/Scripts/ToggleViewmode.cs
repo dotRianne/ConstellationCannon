@@ -7,19 +7,21 @@ public class ToggleViewmode : MonoBehaviour
 
     [Header("References")]
     [SerializeField] private GameObject cannonView;
+    [SerializeField] private GameObject gameUI;
+    [SerializeField] private GameManager gameManager;
 
-    [ReadOnly, SerializeField] private string gameState;
-
-    private void SwapViewmode()
+    public void SwapViewmode()
     {
-        if(gameState == "roaming")
+        if(gameManager.gameState == "roaming")
         {
-            gameState = "cannon";
+            gameManager.gameState = "cannon";
+            gameUI.SetActive(false);
             cannonView.SetActive(true);
         }
-        else if(gameState == "cannon")
+        else if(gameManager.gameState == "cannon")
         {
-            gameState = "roaming";
+            gameManager.gameState = "roaming";
+            gameUI.SetActive(true);
             cannonView.SetActive(false);
         }
     }

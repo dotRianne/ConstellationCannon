@@ -11,7 +11,9 @@ public partial class GameManager : MonoBehaviour
     private int amountOfShots;
     [SerializeField, Tooltip("The current score."), ReadOnly]
     private int score = 0;
-    
+    [Tooltip("State of the game.")]
+    public string gameState = "roaming"; // roaming = free mode, cannon = cannonmode, paused = paused
+
     [Header("Debugging")] 
     [SerializeField, Tooltip("Logs important information of this object.")]
     private bool debugLogging = false;
@@ -55,6 +57,12 @@ public partial class GameManager : MonoBehaviour
             
             // Potential code for 0 shots
         }
+    }
+
+    public void AddBullet(int count)
+    {
+        amountOfShots += count;
+        bulletText.SetText("Stars: " + amountOfShots.ToString());
     }
 
     public void AddPoint()
