@@ -9,10 +9,12 @@ public partial class GameManager : MonoBehaviour
     [Header("Game Settings")]
     [SerializeField, Tooltip("Set the amount of stars.")] 
     private int amountOfShots;
+    [SerializeField, Tooltip("Set the amount of constellations.")]
+    private int totalConstellations = 10;
     [SerializeField, Tooltip("The current score."), ReadOnly]
     private int score = 0;
     [Tooltip("State of the game.")]
-    public string gameState = "roaming"; // roaming = free mode, cannon = cannonmode, paused = paused
+    public string gameState = "roaming"; // roaming = free mode || cannon = cannonmode || paused = paused || ended = game over
 
     [Header("Debugging")] 
     [SerializeField, Tooltip("Logs important information of this object.")]
@@ -26,6 +28,7 @@ public partial class GameManager : MonoBehaviour
 
     [Header("References")]
     [SerializeField] private TMP_Text bulletText;
+    [SerializeField] private EndOfTheGame endScript;
     
     public static GameManager Instance { get; private set; }
 
@@ -71,5 +74,13 @@ public partial class GameManager : MonoBehaviour
         
         if (debugLogging)
             Debugger.Log<GameManager>(scoreIncreaseMessage + score, debugColor);
+
+        if (score >= totalConstellations && endScript != null) EndGame();
+    }
+
+    private void EndGame()
+    {
+        gameState = "ended";
+        endScript.Finish();
     }
 }

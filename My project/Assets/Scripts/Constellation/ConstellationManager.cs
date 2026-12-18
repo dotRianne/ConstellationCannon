@@ -26,6 +26,17 @@ public class ConstellationManager : MonoBehaviour
     [SerializeField] private GameObject enableObject2;
     [SerializeField] private GameObject enableObject3;
 
+    [Header("All Constellations!")]
+    [SerializeField] private bool con1 = false;
+    [SerializeField] private GameObject con2;
+    [SerializeField] private GameObject con3;
+    [SerializeField] private GameObject con4;
+    [SerializeField] private GameObject con5;
+    [SerializeField] private GameObject con6;
+    [SerializeField] private GameObject con7;
+    [SerializeField] private GameObject con8;
+    [SerializeField] private GameObject con9;
+
     [Header("System Backend")]
     [SerializeField, Tooltip("All of the stars"), ReadOnly]
     private List<StarButton> starButtons;
@@ -95,5 +106,12 @@ public class ConstellationManager : MonoBehaviour
         if (enableObject1 != null) enableObject1.SetActive(true);
         if (enableObject2 != null) enableObject2.SetActive(true);
         if (enableObject3 != null) enableObject3.SetActive(true);
+
+        if (con1)
+        {
+            con2.SetActive(true); con3.SetActive(true); con4.SetActive(true);
+            con5.SetActive(true); con6.SetActive(true); con7.SetActive(true);
+            con8.SetActive(true); con9.SetActive(true);
+        }
     }
 }
