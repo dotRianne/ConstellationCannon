@@ -827,6 +827,12 @@ MonoBehaviour:
   lightTransportWarmupSampleMultiplier:
     m_OverrideState: 1
     m_Value: 2
+  lightTransportPunctualLightCandidateCount:
+    m_OverrideState: 1
+    m_Value: 4
+  lightTransportRayTracingNormalBias:
+    m_OverrideState: 0
+    m_Value: 0
   patchFilteringTemporalSmoothing:
     m_OverrideState: 1
     m_Value: 0.8
@@ -863,6 +869,7 @@ MonoBehaviour:
   volumePatchWarpingEnabled:
     m_OverrideState: 1
     m_Value: 1
+  m_SerializedVersion: 1
 --- !u!114 &3959858460715838825
 MonoBehaviour:
   m_ObjectHideFlags: 3
@@ -1002,6 +1009,9 @@ MonoBehaviour:
   m_SpatialFilter:
     m_OverrideState: 1
     m_Value: 0
+  m_DepthSampling:
+    m_OverrideState: 0
+    m_Value: 0
   m_TemporalFilter:
     m_OverrideState: 1
     m_Value: 0
@@ -1029,7 +1039,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f276daaa6a4bdbd48a00b0d6aad77bce, type: 3}
   m_Name: ExposureVolume
   m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.ExposureVolume
-  active: 1
+  active: 0
   mode:
     m_OverrideState: 1
     m_Value: 0

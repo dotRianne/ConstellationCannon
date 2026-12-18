@@ -39,7 +39,8 @@ Material:
     serializedVersion: 3
     m_TexEnvs: []
     m_Ints: []
-    m_Floats: []
+    m_Floats:
+    - _Smoothness: 0
     m_Colors:
     - _BaseColor: {r: 0.18497705, g: 0.4415095, b: 0.06580985, a: 1}
     - _Color: {r: 0.18497702, g: 0.44150946, b: 0.06580983, a: 1}
