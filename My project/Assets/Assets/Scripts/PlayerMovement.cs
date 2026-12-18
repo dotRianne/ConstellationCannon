@@ -46,8 +46,11 @@ public class PlayerMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
+        _rb.linearVelocity = Vector3.zero;
         Vector3 move = new Vector3(movement.x, 0f, movement.y);
-        _rb.MovePosition(_rb.position + move * moveSpeed * Time.fixedDeltaTime);
+        // _rb.MovePosition(_rb.position + move * moveSpeed * Time.fixedDeltaTime);
+
+        _rb.linearVelocity = move * moveSpeed;
     }
 
     private void HandleMovementInput()

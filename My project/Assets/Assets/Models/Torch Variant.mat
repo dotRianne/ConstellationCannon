@@ -42,6 +42,7 @@ Material:
     m_Ints: []
     m_Floats: []
     m_Colors:
+    - _Color: {r: 0.78039217, g: 0.4495467, b: 0.17073095, a: 1}
     - _EmissionColor: {r: 0.5698112, g: 0.106839605, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
