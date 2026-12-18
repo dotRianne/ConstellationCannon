@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 6911ffd9767797e43b5626c06f22d61c
+guid: e6a268db9a5d97e4096f290d4730d255
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6211605538314725894
-    second: nightsky_ui_0
+      213: -1901398592812892374
+    second: CreditsButton_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: nightsky_ui_0
+      name: CreditsButton_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 1920
-        height: 1080
+        width: 380
+        height: 100
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: af5d6e36ca1fbc9a0800000000000000
-      internalID: -6211605538314725894
+      spriteID: a2fb5facd00ec95e0800000000000000
+      internalID: -1901398592812892374
       vertices: []
       indices: 
       edges: []
