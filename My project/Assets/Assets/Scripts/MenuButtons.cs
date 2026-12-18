@@ -21,4 +21,10 @@ public class MenuButtons : MonoBehaviour
 
         to.SetActive(true);
     }
+
+    public void QuitGame()
+    {
+        Debug.Log("quit game");
+        Application.Quit();
+    }
 }
