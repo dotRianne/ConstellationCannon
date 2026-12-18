@@ -1,6 +1,7 @@
 ﻿using JoeyDebugging;
 using UnityEngine;
 using Unity.Scripting.LifecycleManagement;
+using TMPro;
 
 [AutoStaticsCleanup]
 public partial class GameManager : MonoBehaviour
@@ -20,6 +21,9 @@ public partial class GameManager : MonoBehaviour
     private string scoreIncreaseMessage = "SCORE INCREASED TO: ";
     [SerializeField, Tooltip("Color of the script name in the log formatted in hexadecimal.")]
     private string debugColor = "#FFFFFF";
+
+    [Header("References")]
+    [SerializeField] private TMP_Text bulletText;
     
     public static GameManager Instance { get; private set; }
 
@@ -34,6 +38,7 @@ public partial class GameManager : MonoBehaviour
         }
         
         Instance = this;
+        bulletText.SetText("Stars: " + amountOfShots.ToString());
     }
 
     public void Shoot()
@@ -42,6 +47,7 @@ public partial class GameManager : MonoBehaviour
             Debugger.Log<GameManager>(shootingMessage, debugColor);
         
         amountOfShots--;
+        bulletText.SetText("Stars: " + amountOfShots.ToString());
 
         if (amountOfShots <= 0)
         {
