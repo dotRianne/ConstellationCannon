@@ -11,7 +11,11 @@ public class ConstellationManager : MonoBehaviour
     [Header("Constellation Settings")] 
     [SerializeField, Tooltip("The image that gets displayed when the constellation is completed.")]
     private Sprite completedConstellationImage = null;
-    
+    [SerializeField, Tooltip("House linked to the unlit constellation.")]
+    private GameObject houseOff;
+    [SerializeField, Tooltip("House linked to the lit constellation.")]
+    private GameObject houseOn;
+
     [Header("System Backend")]
     [SerializeField, Tooltip("All of the stars"), ReadOnly]
     private List<StarButton> starButtons;
@@ -68,7 +72,9 @@ public class ConstellationManager : MonoBehaviour
         
         if (completedConstellationImage != null)
             _image.sprite = completedConstellationImage;
-        
+
         // Add additional code when a constellation is completed.
+        houseOff.SetActive(false);
+        houseOn.SetActive(true);
     }
 }

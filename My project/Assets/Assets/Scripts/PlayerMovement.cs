@@ -18,10 +18,13 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private GameObject interactionUI;
     private Interactable currentInteractable;
 
+    [Header("References")]
+    [SerializeField] private GameManager gameManager;
+    [SerializeField] private ToggleViewmode toggleView;
+
 
     private Rigidbody _rb;
     private Vector2 movement;
-    private bool isPaused = false;
 
     private void Start()
     {
@@ -30,8 +33,15 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
-        HandleMovementInput();
-        HandleInteraction();
+        if(gameManager.gameState == "roaming")
+        {
+            HandleMovementInput();
+            HandleInteraction();
+        }
+        else if(gameManager.gameState == "cannon")
+        {
+            if (Keyboard.current.eKey.wasPressedThisFrame) toggleView.SwapViewmode();
+        }
     }
 
     private void FixedUpdate()
