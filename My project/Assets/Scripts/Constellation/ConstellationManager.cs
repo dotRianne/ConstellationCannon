@@ -16,6 +16,16 @@ public class ConstellationManager : MonoBehaviour
     [SerializeField, Tooltip("House linked to the lit constellation.")]
     private GameObject houseOn;
 
+    [Header("Disableable objects")]
+    [SerializeField] private GameObject disableObject1;
+    [SerializeField] private GameObject disableObject2;
+    [SerializeField] private GameObject disableObject3;
+
+    [Header("Enableable objects")]
+    [SerializeField] private GameObject enableObject1;
+    [SerializeField] private GameObject enableObject2;
+    [SerializeField] private GameObject enableObject3;
+
     [Header("System Backend")]
     [SerializeField, Tooltip("All of the stars"), ReadOnly]
     private List<StarButton> starButtons;
@@ -33,7 +43,7 @@ public class ConstellationManager : MonoBehaviour
     private Dictionary<StarButton, bool> _constellationCompletionDict = new Dictionary<StarButton, bool>();
     private Image _image;
     
-    private void Start()
+    private void Awake()
     {
         for (int i = 0; i < transform.childCount; i++)
         {
@@ -53,6 +63,7 @@ public class ConstellationManager : MonoBehaviour
         if (constellationComplete) return;
         
         _constellationCompletionDict[starButton] = true;
+        Debug.Log("Constellation status: " + _constellationCompletionDict);
 
         constellationComplete = !_constellationCompletionDict.ContainsValue(false);
         
@@ -76,5 +87,13 @@ public class ConstellationManager : MonoBehaviour
         // Add additional code when a constellation is completed.
         houseOff.SetActive(false);
         houseOn.SetActive(true);
+
+        if (disableObject1 != null) disableObject1.SetActive(false);
+        if (disableObject2 != null) disableObject2.SetActive(false);
+        if (disableObject3 != null) disableObject3.SetActive(false);
+
+        if (enableObject1 != null) enableObject1.SetActive(true);
+        if (enableObject2 != null) enableObject2.SetActive(true);
+        if (enableObject3 != null) enableObject3.SetActive(true);
     }
 }

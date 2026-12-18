@@ -141,6 +141,7 @@ MonoBehaviour:
   debugLogging: 1
   buttonPressedMessage: Button Pressed.
   debugColor: '#FFFFFF'
+  startDone: 1
 --- !u!1 &2440886029202468659
 GameObject:
   m_ObjectHideFlags: 0
@@ -282,6 +283,7 @@ MonoBehaviour:
   debugLogging: 1
   buttonPressedMessage: Button Pressed.
   debugColor: '#FFFFFF'
+  startDone: 0
 --- !u!1 &2498503726169827695
 GameObject:
   m_ObjectHideFlags: 0
@@ -423,6 +425,7 @@ MonoBehaviour:
   debugLogging: 1
   buttonPressedMessage: Button Pressed.
   debugColor: '#FFFFFF'
+  startDone: 0
 --- !u!1 &4215860640044062313
 GameObject:
   m_ObjectHideFlags: 0
@@ -564,6 +567,7 @@ MonoBehaviour:
   debugLogging: 1
   buttonPressedMessage: Button Pressed.
   debugColor: '#FFFFFF'
+  startDone: 0
 --- !u!1 &5934198472858891124
 GameObject:
   m_ObjectHideFlags: 0
@@ -705,6 +709,7 @@ MonoBehaviour:
   debugLogging: 1
   buttonPressedMessage: Button Pressed.
   debugColor: '#FFFFFF'
+  startDone: 1
 --- !u!1 &7918708952744635760
 GameObject:
   m_ObjectHideFlags: 0
@@ -846,6 +851,7 @@ MonoBehaviour:
   debugLogging: 1
   buttonPressedMessage: Button Pressed.
   debugColor: '#FFFFFF'
+  startDone: 0
 --- !u!1 &8494148609924399743
 GameObject:
   m_ObjectHideFlags: 0
@@ -987,6 +993,7 @@ MonoBehaviour:
   debugLogging: 1
   buttonPressedMessage: Button Pressed.
   debugColor: '#FFFFFF'
+  startDone: 1
 --- !u!1001 &5271509042013349555
 PrefabInstance:
   m_ObjectHideFlags: 0

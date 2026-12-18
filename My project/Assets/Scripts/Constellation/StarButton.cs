@@ -28,17 +28,21 @@ public class StarButton : MonoBehaviour
     private Button _button;
     private Image _image;
 
+    [Header("Settings")]
+    [SerializeField] private bool startDone;
+
     private ConstellationManager _cm;
 
     private void Start()
     {
         _button = GetComponent<Button>();
         _image = GetComponent<Image>();
-        
+
         _button.onClick.AddListener(OnStarPressed);
 
         if (updateImageColor)
             _image.color = defaultColor;
+        if (startDone) OnStarPressed();
     }
 
     private void OnStarPressed()
@@ -48,7 +52,7 @@ public class StarButton : MonoBehaviour
         {
             if (GameManager.Instance.AmountOfShots <= 0) return;
 
-            GameManager.Instance.Shoot();
+            if(!startDone) GameManager.Instance.Shoot();
         }
         
         // Ensure that the same star cannot be shot.
