@@ -1,6 +1,7 @@
 using JoeyDebugging;
 using UnityEngine;
 using UnityEngine.UI;
+using System.Collections;
 
 [RequireComponent(typeof(Button), typeof(Image))]
 public class StarButton : MonoBehaviour
@@ -40,8 +41,14 @@ public class StarButton : MonoBehaviour
 
         _button.onClick.AddListener(OnStarPressed);
 
-        if (updateImageColor)
-            _image.color = defaultColor;
+        if (updateImageColor) _image.color = defaultColor;
+
+        if (startDone) StartCoroutine(DelayedPressed());
+    }
+    private IEnumerator DelayedPressed()
+    {
+        yield return new WaitForSeconds(0.1f);
+
         if (startDone) OnStarPressed();
     }
 

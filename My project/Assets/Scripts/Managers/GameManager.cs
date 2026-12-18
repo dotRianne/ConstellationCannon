@@ -76,6 +76,37 @@ public partial class GameManager : MonoBehaviour
             Debugger.Log<GameManager>(scoreIncreaseMessage + score, debugColor);
 
         if (score >= totalConstellations && endScript != null) EndGame();
+
+        switch (score)
+        {
+            case 1:
+                RenderSettings.ambientLight = new Color(0.05f, 0.05f, 0.05f, 0f);
+                break;
+            case 2:
+                RenderSettings.ambientLight = new Color(0.1f, 0.1f, 0.1f, 0f);
+                break;
+            case 3:
+                RenderSettings.ambientLight = new Color(0.15f, 0.15f, 0.15f, 0f);
+                break;
+            case 4:
+                RenderSettings.ambientLight = new Color(0.2f, 0.2f, 0.2f, 0f);
+                break;
+            case 5:
+                RenderSettings.ambientLight = new Color(0.25f, 0.25f, 0.25f, 0f);
+                break;
+            case 6:
+                RenderSettings.ambientLight = new Color(0.3f, 0.3f, 0.3f, 0f);
+                break;
+            case 7:
+                RenderSettings.ambientLight = new Color(0.35f, 0.35f, 0.35f, 0f);
+                break;
+            case 8:
+                RenderSettings.ambientLight = new Color(0.4f, 0.4f, 0.4f, 0f);
+                break;
+            default:
+                RenderSettings.ambientLight = new Color(0f, 0f, 0f, 0f);
+                break;
+        }
     }
 
     private void EndGame()
