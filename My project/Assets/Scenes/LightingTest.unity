@@ -14828,6 +14828,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 3952832093314208442, guid: f9524d8dfbb9e334583a11c432566d72, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4483648434407133204, guid: f9524d8dfbb9e334583a11c432566d72, type: 3}
       propertyPath: m_LocalPosition.x
       value: -31.892002
@@ -14880,6 +14884,10 @@ PrefabInstance:
       propertyPath: interactionUI
       value: 
       objectReference: {fileID: 1775916105}
+    - target: {fileID: 7234730195011237128, guid: f9524d8dfbb9e334583a11c432566d72, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
