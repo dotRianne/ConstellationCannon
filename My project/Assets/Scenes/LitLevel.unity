@@ -36019,7 +36019,7 @@ PrefabInstance:
     - target: {fileID: 7568640542873386872, guid: dcc1066db9af0844ab6bc1d4c1e51563, type: 3}
       propertyPath: con9
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2135574434}
     - target: {fileID: 7568640542873386872, guid: dcc1066db9af0844ab6bc1d4c1e51563, type: 3}
       propertyPath: gate1
       value: 
@@ -52879,6 +52879,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 4621966995930305252, guid: 2c840fd4291157a46b32000ebf031f40, type: 3}
   m_PrefabInstance: {fileID: 2134791909}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2135574434 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8589409005228926777, guid: dcc1066db9af0844ab6bc1d4c1e51563, type: 3}
+  m_PrefabInstance: {fileID: 1479059732}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2135660732
 PrefabInstance:
