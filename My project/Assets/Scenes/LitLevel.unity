@@ -5331,6 +5331,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5029415680348973335, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5029415680348973335, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
       propertyPath: toggleView
       value: 
       objectReference: {fileID: 481045840}
@@ -12053,7 +12057,7 @@ PrefabInstance:
       objectReference: {fileID: 1479059733}
     - target: {fileID: 7800068509436122708, guid: 6316a80faaa8933469efda5c881f6256, type: 3}
       propertyPath: candyCount
-      value: 2
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7800068509436122708, guid: 6316a80faaa8933469efda5c881f6256, type: 3}
       propertyPath: totalConstellations
@@ -15857,6 +15861,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1460985578921119322, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
       propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5029415680348973335, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
+      propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5029415680348973335, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
@@ -29305,6 +29313,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5029415680348973335, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5029415680348973335, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
       propertyPath: toggleView
       value: 
       objectReference: {fileID: 481045840}
@@ -38016,6 +38028,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5029415680348973335, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5029415680348973335, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
       propertyPath: toggleView
       value: 
       objectReference: {fileID: 481045840}
@@ -38104,6 +38120,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1460985578921119322, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
       propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5029415680348973335, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
+      propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5029415680348973335, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
@@ -39489,6 +39509,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1460985578921119322, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
       propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5029415680348973335, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
+      propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5029415680348973335, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
@@ -53873,6 +53897,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5029415680348973335, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5029415680348973335, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
       propertyPath: toggleView
       value: 
       objectReference: {fileID: 481045840}
@@ -54233,6 +54261,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1460985578921119322, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
       propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5029415680348973335, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
+      propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5029415680348973335, guid: d218f9f4713ab04419d9b08c1fa8feef, type: 3}
