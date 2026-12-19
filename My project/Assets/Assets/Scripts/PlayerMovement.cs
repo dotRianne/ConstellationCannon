@@ -1,5 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Audio;
+using System.Collections;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -21,14 +23,19 @@ public class PlayerMovement : MonoBehaviour
     [Header("References")]
     [SerializeField] private GameManager gameManager;
     [SerializeField] private ToggleViewmode toggleView;
+    [SerializeField] private AudioClip[] footsteps;
 
 
     private Rigidbody _rb;
+    private AudioSource _ac;
     private Vector2 movement;
+
+    private bool footstepPlaying = false;
 
     private void Start()
     {
         _rb = GetComponent<Rigidbody>();
+        _ac = GetComponent<AudioSource>();
     }
 
     private void Update()
@@ -51,6 +58,18 @@ public class PlayerMovement : MonoBehaviour
         // _rb.MovePosition(_rb.position + move * moveSpeed * Time.fixedDeltaTime);
 
         _rb.linearVelocity = move * moveSpeed;
+        if (move != Vector3.zero && !footstepPlaying) 
+        {
+            footstepPlaying = true;
+            _ac.clip = footsteps[Random.Range(0, footsteps.Length)];
+            _ac.Play();
+            StartCoroutine(SlowFootsteps());
+        }
+    }
+    private IEnumerator SlowFootsteps()
+    {
+        yield return new WaitForSeconds(0.3f);
+        footstepPlaying = false;
     }
 
     private void HandleMovementInput()

@@ -7,6 +7,15 @@ public class MenuButtons : MonoBehaviour
     [SerializeField] private GameObject main;
     [SerializeField] private GameObject settings;
     [SerializeField] private GameObject credits;
+    [SerializeField] private AudioClip clickSound;
+
+    private AudioSource _ac;
+
+    void Start()
+    {
+        _ac = GetComponent<AudioSource>();
+        _ac.clip = clickSound;
+    }
 
     public void SwapScene(int index)
     {
@@ -20,6 +29,7 @@ public class MenuButtons : MonoBehaviour
         credits.SetActive(false);
 
         to.SetActive(true);
+        _ac.Play();
     }
 
     public void QuitGame()

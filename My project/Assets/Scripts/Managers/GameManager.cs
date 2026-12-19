@@ -1,5 +1,6 @@
 ﻿using JoeyDebugging;
 using UnityEngine;
+using UnityEngine.Audio;
 using Unity.Scripting.LifecycleManagement;
 using TMPro;
 
@@ -29,10 +30,13 @@ public partial class GameManager : MonoBehaviour
     [Header("References")]
     [SerializeField] private TMP_Text bulletText;
     [SerializeField] private EndOfTheGame endScript;
+    [SerializeField] private AudioClip shotSound;
+    [SerializeField] private AudioClip pickupSound;
     
     public static GameManager Instance { get; private set; }
 
     public int AmountOfShots => amountOfShots;
+    private AudioSource _ac;
     
     private void Awake()
     {
@@ -43,6 +47,7 @@ public partial class GameManager : MonoBehaviour
         }
         
         Instance = this;
+        _ac = GetComponent<AudioSource>();
         bulletText.SetText("Stars: " + amountOfShots.ToString());
     }
 
@@ -52,6 +57,8 @@ public partial class GameManager : MonoBehaviour
             Debugger.Log<GameManager>(shootingMessage, debugColor);
         
         amountOfShots--;
+        _ac.clip = shotSound;
+        _ac.Play();
         bulletText.SetText("Stars: " + amountOfShots.ToString());
 
         if (amountOfShots <= 0)
@@ -65,6 +72,8 @@ public partial class GameManager : MonoBehaviour
     public void AddBullet(int count)
     {
         amountOfShots += count;
+        _ac.clip = pickupSound;
+        _ac.Play();
         bulletText.SetText("Stars: " + amountOfShots.ToString());
     }
 
