@@ -6,6 +6,7 @@ TagManager:
   tags:
   - cannon
   - pickup
+  - candycane
   layers:
   - Default
   - TransparentFX
