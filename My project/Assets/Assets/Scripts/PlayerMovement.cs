@@ -63,7 +63,7 @@ public class PlayerMovement : MonoBehaviour
         if (move != Vector3.zero && !footstepPlaying) 
         {
             footstepPlaying = true;
-            _ac.clip = footsteps[Random.Range(0, footsteps.Length)];
+            _ac.clip = footsteps[Random.Range(0, footsteps.Length -1)];
             _ac.Play();
             StartCoroutine(SlowFootsteps());
         }
