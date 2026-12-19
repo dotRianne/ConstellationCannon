@@ -16,7 +16,8 @@ public class EndOfTheGame : MonoBehaviour
 
         for (int i = 0; i < _gm.candyCount; i++)
         {
-            candyCanesAtEnd[i].SetActive(true);
+            if(candyCanesAtEnd.Length > _gm.candyCount)
+                candyCanesAtEnd[i].SetActive(true);
         }
 
         endGO.SetActive(true);

@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using TMPro;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -21,6 +22,7 @@ public class PlayerMovement : MonoBehaviour
     [Header("References")]
     [SerializeField] private GameManager gameManager;
     [SerializeField] private ToggleViewmode toggleView;
+    [SerializeField] private TMP_Text interactText;
 
 
     private Rigidbody _rb;
@@ -88,6 +90,9 @@ public class PlayerMovement : MonoBehaviour
                     {
                         closestDistance = distance;
                         currentInteractable = interactable;
+                        if (currentInteractable.tag == "pickup" && interactText.text != "Interact with star?") interactText.SetText("Interact with star?");
+                        if (currentInteractable.tag == "cannon" && interactText.text != "Enter cannon?") interactText.SetText("Enter cannon?");
+                        if (currentInteractable.tag == "candycane" && interactText.text != "Collect candycane?") interactText.SetText("Collect candycane?");
                     }
                 }
             }
