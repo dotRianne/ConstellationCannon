@@ -14403,10 +14403,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2068561458}
     m_Modifications:
+    - target: {fileID: 1259764663251780185, guid: dc723adf6e9f7bf449cf5dfe98804972, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 837d8152b6e413a418e665a4d6065fe9, type: 2}
     - target: {fileID: 1272934485416583375, guid: dc723adf6e9f7bf449cf5dfe98804972, type: 3}
       propertyPath: m_Name
       value: SealHouse
       objectReference: {fileID: 0}
+    - target: {fileID: 3962848139062746171, guid: dc723adf6e9f7bf449cf5dfe98804972, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5560908850098833164, guid: dc723adf6e9f7bf449cf5dfe98804972, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6356258317444827962, guid: dc723adf6e9f7bf449cf5dfe98804972, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 837d8152b6e413a418e665a4d6065fe9, type: 2}
     - target: {fileID: 8931257195269352609, guid: dc723adf6e9f7bf449cf5dfe98804972, type: 3}
       propertyPath: m_LocalPosition.x
       value: -38.77
