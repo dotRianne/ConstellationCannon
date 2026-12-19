@@ -4419,9 +4419,17 @@ PrefabInstance:
       value: Cannon
       objectReference: {fileID: 0}
     - target: {fileID: 8722987673530265939, guid: 2010b0e265bf25f4db86bd22f4952673, type: 3}
+      propertyPath: nightSky
+      value: 
+      objectReference: {fileID: 1648218187}
+    - target: {fileID: 8722987673530265939, guid: 2010b0e265bf25f4db86bd22f4952673, type: 3}
       propertyPath: toggleView
       value: 
       objectReference: {fileID: 481045840}
+    - target: {fileID: 8722987673530265939, guid: 2010b0e265bf25f4db86bd22f4952673, type: 3}
+      propertyPath: cannonStart
+      value: 
+      objectReference: {fileID: 1479059737}
     - target: {fileID: 8722987673530265939, guid: 2010b0e265bf25f4db86bd22f4952673, type: 3}
       propertyPath: gameManager
       value: 
@@ -18440,6 +18448,11 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7007217125878964914, guid: dcc1066db9af0844ab6bc1d4c1e51563, type: 3}
   m_PrefabInstance: {fileID: 1479059732}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1479059737 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1698773037427510245, guid: dcc1066db9af0844ab6bc1d4c1e51563, type: 3}
+  m_PrefabInstance: {fileID: 1479059732}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1485015561
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -20316,6 +20329,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7601867617664676097, guid: 2c2623a3a7c3a6b4bacddbdf186ed3da, type: 3}
   m_PrefabInstance: {fileID: 2990966595879497346}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1648218187 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 156439787328973222, guid: dcc1066db9af0844ab6bc1d4c1e51563, type: 3}
+  m_PrefabInstance: {fileID: 1479059732}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1650506007
 GameObject:
   m_ObjectHideFlags: 0
@@ -21235,6 +21253,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 6857901434289488637, guid: af4a76bafaa7d98468a72eb1abaa7fbb, type: 3}
   m_PrefabInstance: {fileID: 1760679043}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1766497833 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6966096050203172976, guid: dcc1066db9af0844ab6bc1d4c1e51563, type: 3}
+  m_PrefabInstance: {fileID: 1479059732}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1775916105
 GameObject:
@@ -25008,9 +25031,17 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 8722987673530265939, guid: 2010b0e265bf25f4db86bd22f4952673, type: 3}
+      propertyPath: nightSky
+      value: 
+      objectReference: {fileID: 1648218187}
+    - target: {fileID: 8722987673530265939, guid: 2010b0e265bf25f4db86bd22f4952673, type: 3}
       propertyPath: toggleView
       value: 
       objectReference: {fileID: 481045840}
+    - target: {fileID: 8722987673530265939, guid: 2010b0e265bf25f4db86bd22f4952673, type: 3}
+      propertyPath: cannonStart
+      value: 
+      objectReference: {fileID: 1766497833}
     - target: {fileID: 8722987673530265939, guid: 2010b0e265bf25f4db86bd22f4952673, type: 3}
       propertyPath: gameManager
       value: 

@@ -5,6 +5,9 @@ public class Interactable : MonoBehaviour
     [SerializeField] private ToggleViewmode toggleView;
     [SerializeField] private GameManager gameManager;
 
+    [SerializeField] private GameObject nightSky;
+    [SerializeField] private GameObject cannonStart;
+
     public virtual void Interact()
     {
         Debug.Log("Interacted with: " + name);
@@ -19,6 +22,7 @@ public class Interactable : MonoBehaviour
 
         else if(this.tag == "cannon")
         {
+            nightSky.transform.position = cannonStart.transform.position;
             toggleView.SwapViewmode();
         }
     }
