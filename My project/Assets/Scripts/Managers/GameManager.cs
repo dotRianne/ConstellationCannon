@@ -16,6 +16,7 @@ public partial class GameManager : MonoBehaviour
     private int score = 0;
     [Tooltip("State of the game.")]
     public string gameState = "roaming"; // roaming = free mode || cannon = cannonmode || paused = paused || ended = game over
+    public int candyCount = 0;
 
     [Header("Debugging")] 
     [SerializeField, Tooltip("Logs important information of this object.")]
@@ -67,6 +68,11 @@ public partial class GameManager : MonoBehaviour
             
             // Potential code for 0 shots
         }
+    }
+
+    public void AddCandycane(int count)
+    {
+        candyCount += count;
     }
 
     public void AddBullet(int count)
