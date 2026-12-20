@@ -53447,6 +53447,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 8300000, guid: c2643ddf55d8dba4ba907acd72cd38bf, type: 3}
     - target: {fileID: 7234730195011237128, guid: f9524d8dfbb9e334583a11c432566d72, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7234730195011237128, guid: f9524d8dfbb9e334583a11c432566d72, type: 3}
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}

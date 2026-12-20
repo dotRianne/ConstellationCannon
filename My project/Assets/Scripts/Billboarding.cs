@@ -16,6 +16,6 @@ public class Billboarding : MonoBehaviour
     public void UpdateBillboarding()
     {
         transform.eulerAngles = _cam.transform.eulerAngles;
-        _coll.transform.eulerAngles = new Vector3(0, _cam.transform.eulerAngles.y, 0);
+        if (_coll != null) _coll.transform.eulerAngles = new Vector3(0, _cam.transform.eulerAngles.y, 0);
     }
 }
