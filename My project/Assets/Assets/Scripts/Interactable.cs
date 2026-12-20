@@ -25,6 +25,12 @@ public class Interactable : MonoBehaviour
             nightSky.transform.position = cannonStart.transform.position;
             toggleView.SwapViewmode();
         }
+
+        else if(this.tag == "candycane")
+        {
+            gameManager.AddCandycane(4);
+            Destroy(gameObject);
+        }
     }
 
 }
